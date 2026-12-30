@@ -1,0 +1,17 @@
+.fraud-analysis-panel{margin-bottom:14px}
+.fraud-existing-note{display:flex;align-items:flex-start;gap:8px;margin:0 0 14px;padding:10px 11px;border:1px solid rgba(239,182,93,.2);border-radius:6px;background:rgba(239,182,93,.045);color:#c5ad7b;font-size:9px;line-height:1.5}
+.fraud-existing-note svg{flex:none;margin-top:1px;color:#efb65d}
+.fraud-analysis-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fraud-analysis-form>label{display:grid;gap:5px;color:#879aaa;font-size:8px}
+.fraud-analysis-form input{width:100%;height:33px;padding:0 9px;border:1px solid #283a49;border-radius:6px;background:#0b1721;color:#cfdae2;font:inherit;font-size:9px}
+.fraud-analysis-form input:focus{border-color:#40cdb2;outline:0}
+.fraud-submit-row{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin-top:2px}
+.fraud-submit-row>span{color:#728797;font:8px ui-monospace,SFMono-Regular,Consolas,monospace}
+.fraud-api-error,.fraud-api-success{display:flex;align-items:flex-start;gap:8px;margin:0 0 13px;padding:10px 12px;border-radius:7px;font-size:9px;line-height:1.5}
+.fraud-api-error{border:1px solid rgba(242,113,121,.28);background:rgba(242,113,121,.06);color:#ef9ba1}
+.fraud-api-success{align-items:center;border:1px solid rgba(64,205,178,.2);background:rgba(64,205,178,.05);color:#69d6bb}
+.fraud-api-error svg{flex:none;margin-top:1px}.fraud-api-error strong,.fraud-api-error span{display:block}.fraud-api-error strong{margin-bottom:2px;color:#f19aa0}
+.fraud-result-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:11px;border:1px solid #20313f;border-radius:7px;background:#0c1722}
+.fraud-result-grid>div>span{display:block;margin-bottom:6px;color:#718698;font-size:8px}.fraud-result-grid>div>strong{display:block;color:#d7e3e9;font-size:11px}.fraud-result-grid .score-cell{margin-top:7px}
+.fraud-result-reasons{display:grid;gap:6px;margin:0;padding:0;list-style:none}.fraud-result-reasons li{padding:8px 10px;border:1px solid #1e303a;border-radius:5px;background:#0d1923;color:#aebdc7;font-size:9px}
+@media(max-width:650px){.fraud-analysis-form,.fraud-result-grid{grid-template-columns:1fr}.fraud-result-grid>div{padding-bottom:5px}.fraud-submit-row{align-items:flex-start;flex-direction:column}}

@@ -1,0 +1,23 @@
+.investigation-section{display:grid;gap:7px;padding:10px 0;border-bottom:1px solid #1c2c39}
+.investigation-section>h3{margin:0;color:#dce6ec;font:500 12px 'Space Grotesk',sans-serif}
+.investigation-section-intro{margin:0;color:#8498a7;font-size:8px;line-height:1.5}
+.investigation-executive-summary{padding:11px;border:1px solid #20313f;border-radius:7px;background:#0c1722}
+.investigation-executive-summary p{margin:0;color:#a9b9c3;font-size:8.5px;line-height:1.6}
+.investigation-executive-summary .investigation-summary-indicator{padding:7px 8px;border-left:2px solid #e5b966;background:rgba(239,182,93,.045);color:#c5b184}
+.investigation-finding-group{padding:8px 9px;border-left:2px solid #4c9e91;background:#0c1722}
+.investigation-finding-group h4,.investigation-subheading{margin:0 0 4px;color:#bfd0d9;font-size:8.5px}
+.investigation-finding-group p{margin:0;color:#8fa2af;font-size:8px;line-height:1.5}
+.investigation-finding-group p+p{margin-top:5px}
+.investigation-confirmed{border-color:#40cdb2}.investigation-suspicious{border-color:#efb65d}.investigation-missing{border-color:#7084ff}
+.investigation-recommendation-label{margin:0;color:#d2b777;font-size:8px}.investigation-subheading{margin-top:4px;color:#8197a5}
+.report-account-graph-wrap{width:100%;overflow-x:auto;overflow-y:hidden;border:1px solid #1b2b38;border-radius:7px;background:linear-gradient(180deg,#0c1722,#0a141e)}
+.report-account-graph{display:block;width:auto;max-width:none;height:auto;padding:8px}
+.report-account-graph defs marker path{fill:#55d2b5}
+.report-graph-edge path{fill:none;stroke:#46c5ac;stroke-width:1.6}.report-graph-edge-risk path{stroke:#e5b966}
+.report-graph-edge rect{fill:#101e2a;stroke:#2a414c;stroke-width:1}.report-graph-edge-risk rect{stroke:#9b7941}
+.report-edge-id{fill:#9eb1bd;font:500 7px 'DM Sans',sans-serif}.report-edge-amount{fill:#d6e3e6;font:600 8px 'DM Sans',sans-serif}
+.report-graph-node rect{fill:#101d29;stroke:#344654;stroke-width:1.2}.report-graph-node-risk rect{fill:#281a22;stroke:#df7279;stroke-width:1.5}
+.report-graph-node-linked-risk rect{fill:#261f16;stroke:#d1a653;stroke-width:1.5}
+.report-node-account{fill:#d7e2e8;font:600 10px ui-monospace,SFMono-Regular,Consolas,monospace}.report-node-risk{fill:#8295a2;font:600 7px 'DM Sans',sans-serif;letter-spacing:.4px}.report-graph-node-risk .report-node-risk{fill:#f18c93}
+.report-graph-node-linked-risk .report-node-risk{fill:#e5bf70}
+.report-graph-note{margin:0;padding:7px 9px;color:#8397a4;font-size:7.5px;line-height:1.5}

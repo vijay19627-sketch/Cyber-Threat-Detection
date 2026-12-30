@@ -1,0 +1,20 @@
+.mule-svg-wrap{width:100%;overflow:auto;border:1px solid #1b2b38;border-radius:7px;background:linear-gradient(180deg,#0c1722,#0a141e)}
+.mule-svg-graph{display:block;width:auto;max-width:none;height:auto;min-height:160px;padding:8px}
+.mule-svg-edge path{fill:none;stroke:#43bfa8;stroke-width:1.7;opacity:.82}
+.mule-edge-arrowhead{fill:#54d4b7}
+.mule-svg-edge rect{fill:#101e2a;stroke:#2a414c;stroke-width:1}
+.mule-svg-edge text{fill:#d2e4e3;font:600 9px 'DM Sans',sans-serif}
+.mule-svg-edge .mule-svg-transaction{fill:#8da3b1;font-size:7px;font-weight:500}
+.mule-svg-edge .mule-svg-amount{fill:#d2e4e3;font-size:9px;font-weight:700}
+.mule-svg-edge .mule-svg-time{fill:#7f95a4;font-size:6px;font-weight:500}
+.mule-svg-node rect{fill:#101d29;stroke:#344654;stroke-width:1.2}
+.mule-svg-node-suspicious rect{fill:#281a22;stroke:#df7279;stroke-width:1.5}
+.mule-svg-node-analysis-start rect{stroke:#40cdb2;stroke-width:1.7}
+.mule-svg-account{fill:#d7e2e8;font:600 11px ui-monospace,SFMono-Regular,Consolas,monospace}
+.mule-svg-risk{fill:#8193a1;font:600 8px 'DM Sans',sans-serif;letter-spacing:.55px}
+.mule-svg-totals{fill:#8ea3b0;font:500 7px 'DM Sans',sans-serif}
+.mule-svg-node-suspicious .mule-svg-risk{fill:#f18c93}
+.mule-graph-legend{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;padding:8px 10px;border-top:1px solid #1b2b38;color:#778b9b;font-size:8px}
+.mule-graph-legend span{display:inline-flex;align-items:center;gap:5px}.mule-graph-legend i{width:8px;height:8px;border:1px solid #344654;border-radius:2px;background:#101d29}.mule-graph-legend .mule-legend-suspicious{border-color:#df7279;background:#281a22}
+.mule-graph-legend .mule-legend-start{border-color:#40cdb2;background:#102522}
+.mule-origin-context{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px;padding:9px 11px;border:1px solid #203440;border-radius:7px;background:#0d1923;color:#9aabb7;font-size:9px}.mule-origin-context strong{color:#d4e0e6}.mule-origin-context>strong{color:#e5b966;letter-spacing:.2px}

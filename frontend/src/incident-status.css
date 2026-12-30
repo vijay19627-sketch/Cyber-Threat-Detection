@@ -1,0 +1,9 @@
+.incident-status-editor{margin:13px 0 15px;padding:11px 12px;border:1px solid #203342;border-radius:7px;background:#0d1924}
+.incident-status-editor>label{display:block;margin-bottom:7px;color:#8ea0af;font-size:8px;font-weight:600;letter-spacing:.4px}
+.incident-status-controls{display:flex;align-items:center;gap:8px}
+.incident-status-controls select{height:31px;min-width:150px;padding:0 9px;border:1px solid #293c4b;border-radius:6px;background:#101d29;color:#d2dee6;font:inherit;font-size:9px}
+.incident-status-controls .button{min-height:31px}
+.status-update-feedback{margin:7px 0 0;color:#8da1b0;font-size:8px;line-height:1.45}
+.status-update-feedback.status-update-success{color:#69d6bb}
+.status-update-feedback.status-update-error{color:#f2858b}
+@media(max-width:600px){.incident-status-controls{align-items:stretch;flex-direction:column}.incident-status-controls select{width:100%}}
